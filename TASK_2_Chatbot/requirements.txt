@@ -1,0 +1,5 @@
+Flask>=3.0,<4
+ChatterBot==1.2.14
+nltk>=3.9
+spacy>=3.8
+SQLAlchemy>=2.0
